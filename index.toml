@@ -1093,11 +1093,6 @@ hash = "b66c76dd9148686b0bccc5166839892b2442197504510bd9cca1306755a18ad1"
 metafile = true
 
 [[files]]
-file = "mods/confluence.pw.toml"
-hash = "92a386185d98a3425a02acf3cbc1740f4f38f53a06de3032d684071951970419"
-metafile = true
-
-[[files]]
 file = "mods/cooking-for-blockheads.pw.toml"
 hash = "36653f8b0a058dfd69dc753d39818fcdb24524e2e77f79ed7f0aa15be0c34afd"
 metafile = true
