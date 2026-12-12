@@ -1,1 +1,5 @@
 README.md
+config/voicechat/voicechat-client.properties
+config/voicechat/player-volumes.properties
+config/voicechat/category-volumes.properties
+config/voicechat/username-cache.json
