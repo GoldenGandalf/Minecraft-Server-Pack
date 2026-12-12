@@ -1079,6 +1079,11 @@ file = "mods/cc-tweaked-1.21.1-forge-1.119.0.jar"
 hash = "169e2fe0445e320562c0568baa4c796a69a3464a0a5e902c484be1be3e326a0b"
 
 [[files]]
+file = "mods/cc-tweaked-x-lightmans-currency-cclc.pw.toml"
+hash = "bcf5313dfe93e57ae8679f59cb14f4488fc25a62883bfc2e49209de4b9149450"
+metafile = true
+
+[[files]]
 file = "mods/click-machine.pw.toml"
 hash = "ee67fef2a0cb134dbbca260b3f70cd0bc8f15ed9617fdffc134758c756658fb7"
 metafile = true

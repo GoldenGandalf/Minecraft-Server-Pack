@@ -1,0 +1,13 @@
+name = "CC:Tweaked x Lightman's Currency | CCLC"
+filename = "cclc-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b62902c272846067e16ac74a72b76dcceec941d0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6602342
+project-id = 1277541
