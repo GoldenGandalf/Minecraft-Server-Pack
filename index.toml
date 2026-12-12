@@ -1424,6 +1424,11 @@ hash = "85b0bb55b80d196b879fe6755cd7cc509f6ecd5706bb25acd43826da5335dd57"
 metafile = true
 
 [[files]]
+file = "mods/mca-expressions.pw.toml"
+hash = "da32d44291278cb29e56378b1a3fc492f214389ac53c39bc14135c812aa6fa69"
+metafile = true
+
+[[files]]
 file = "mods/mca-social-expansion.pw.toml"
 hash = "65ffaeb509e51ec146a35fe0427752e14f590784ac6937a730388daa67430130"
 metafile = true

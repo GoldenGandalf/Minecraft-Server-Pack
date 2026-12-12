@@ -1,0 +1,13 @@
+name = "MCA Expressions"
+filename = "mca-expressions-NeoForge-1.21.1-v0.5.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "054acf4180d8815b0c7e90d01c18e90c998934ed"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10174144
+project-id = 1669733
