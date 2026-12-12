@@ -1,0 +1,13 @@
+name = "iChun Gravity Gun Mod Revival"
+filename = "GravityGunRevival-1.21.1-1.3.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d072a0da5a16bf0aeb583761cf68ebd72fceaacd"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8981959
+project-id = 1452616

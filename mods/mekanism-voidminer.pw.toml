@@ -1,0 +1,13 @@
+name = "Mekanism：Voidminer"
+filename = "MekanismVoidminer-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "aafac5f72ae1841b7dff73606702661b5b23f33d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9524865
+project-id = 1793522

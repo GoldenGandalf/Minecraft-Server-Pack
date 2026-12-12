@@ -1,0 +1,78 @@
+#Log the detected ore catalog to the game log.
+debugLogging = false
+
+	[machine.miner]
+		#Base FE cost of a single ore. The machine's base usage is energyPerOre × oreModeEnergyMultiplier / ticksPerOre, converted to Mekanism joules with feConversionRate, and the speed upgrade multiplier applies on top of that usage.
+		# Default: 2000
+		# Range: 1 ~ 9223372036854775807
+		energyPerOre = 2000
+		#Size of the machine's internal energy buffer, in FE. Stored internally as Mekanism joules (FE × feConversionRate), so the tooltip shows exactly the number you write here. Energy upgrade cards scale it by maxUpgradeMultiplier × 2 × card count.
+		# Default: 2000000
+		# Range: 1 ~ 9223372036854775807
+		energyCapacity = 2000000
+		#Base ticks required to produce one ore at base speed. Speed upgrade cards first compress the cycle down to 1 tick; any spare cards past that point convert into parallel output.
+		# Default: 40
+		# Range: 1 ~ 12000
+		ticksPerOre = 40
+		#Multiplier folded into the base energy per tick. Mekanism machines only have one base usage value, so this always applies instead of being read per mode.
+		# Default: 1.5
+		# Range: 0.01 ~ 1000.0
+		oreModeEnergyMultiplier = 1.5
+		#How many ores are added to the cache each completed cycle.
+		# Default: 1
+		# Range: 1 ~ 64
+		oresPerCycle = 1
+		#Maximum cached amount per ore type.
+		# Default: 2000000
+		# Range: > 1
+		cacheLimit = 2000000
+		#Maximum number of basic process upgrade cards that can be installed. Range 1-10.
+		# Default: 4
+		# Range: 1 ~ 10
+		basicProcessMax = 4
+		#Maximum number of advanced process upgrade cards that can be installed. Range 1-10.
+		# Default: 4
+		# Range: 1 ~ 10
+		advancedProcessMax = 4
+		#Maximum number of elite process upgrade cards that can be installed. Range 1-10.
+		# Default: 4
+		# Range: 1 ~ 10
+		eliteProcessMax = 4
+		#Maximum number of ultimate process upgrade cards that can be installed. Range 1-10.
+		# Default: 4
+		# Range: 1 ~ 10
+		ultimateProcessMax = 4
+
+	[machine.generator]
+		#Base energy produced per tick by the void generator, in FE. Speed upgrade cards multiply it by maxUpgradeMultiplier^x (x = number of speed cards). Stack upgrade cards multiply it by another maxUpgradeMultiplier^x (x = number of stack cards), the same factor the energy buffer uses.
+		# Default: 20000
+		# Range: 1 ~ 9223372036854775807
+		generatorProduction = 20000
+		#Size of the void generator's internal energy buffer, in FE. Energy upgrade cards multiply it by maxUpgradeMultiplier^x (x = number of energy cards), and stack upgrade cards multiply it by another maxUpgradeMultiplier^x, exactly like the production rate. The creative upgrade pushes it to Long.MAX_VALUE instead.
+		# Default: 200000000
+		# Range: 1 ~ 9223372036854775807
+		generatorCapacity = 200000000
+
+	[machine.fluid_drill]
+		#每个完整周期抽取的流体量（mB）。速度升级会压缩周期，从而放大单位时间内的抽取量。
+		# Default: 1000
+		# Range: > 1
+		fluidPerCycle = 1000
+		#每种流体在钻机内部的最大存量（mB）。到顶后该流体不再累积。
+		# Default: 2000000
+		# Range: > 1
+		fluidCacheLimit = 2000000
+		#对外输出的中转罐容量（mB）。管道每 tick 从这里抽，抽空后由内部存量补满。
+		# Default: 64000
+		# Range: > 1
+		fluidTankCapacity = 64000
+
+[ores]
+	#Disabled ores: these are never generated. Accepts exact ids ('mod:tin_ore'), paths ('tin_ore') and '*' wildcards ('mod:*_ore'). Lines starting with 'regex:' are treated as Java regular expressions.
+	oreBlacklist = []
+	#Enabled ores: if this list is not empty, ONLY matching ores are generated. Leave empty to enable every detected ore except the blacklist. Same matching rules as the blacklist.
+	oreWhitelist = []
+	#Additional ore entries that are not detected automatically. Format: 'ore_item_id'. Example: 'thermal:tin_ore'.
+	extraOres = []
+	#Item tags scanned for ore blocks. The material-specific child tags are used automatically.
+	oreTags = ["c:ores", "forge:ores"]

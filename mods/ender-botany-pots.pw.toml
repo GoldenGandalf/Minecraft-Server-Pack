@@ -1,0 +1,13 @@
+name = "Ender Botany Pots"
+filename = "enderbotanypots-1.21.1-0.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9f9cb0e004b2334d62b0bc233af6098b6f4cdfe3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7677374
+project-id = 1405461

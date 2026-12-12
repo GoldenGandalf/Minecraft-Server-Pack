@@ -1,0 +1,22 @@
+#Allowed Values: AUTO, P360, P480, P720, P1080
+videoQuality = "AUTO"
+#Allowed Values: AUTO, FPS_30, FPS_60
+frameRateLimit = "AUTO"
+# Default: 1.0
+# Range: 0.0 ~ 1.0
+masterMediaVolume = 1.0
+#Let FFmpeg use the GPU video decoder when available; falls back to software on failure
+hardwareDecoding = true
+globalDebug = false
+#Interval between background yt-dlp release checks
+# Default: 24
+# Range: 1 ~ 168
+ytDlpUpdateIntervalHours = 24
+#Allow explicit environment/PATH tools if automatic provisioning fails
+developerToolFallback = false
+#Open the frame screen in advanced mode (all options) instead of the simple mode
+advancedScreen = false
+#Maximum number of media sessions decoded at the same time; frames beyond it show a limit message
+# Default: 8
+# Range: 1 ~ 32
+maxActiveSessions = 8

@@ -1,0 +1,30 @@
+#Authoritative limits applied to display changes and incoming packets.
+[limits]
+	# Default: 32.0
+	# Range: 0.1 ~ 256.0
+	maxWidth = 32.0
+	# Default: 32.0
+	# Range: 0.1 ~ 256.0
+	maxHeight = 32.0
+	# Default: 512.0
+	# Range: 8.0 ~ 2048.0
+	maxRenderDistance = 512.0
+	# Default: 512.0
+	# Range: 1.0 ~ 2048.0
+	maxAudioDistance = 512.0
+	# Default: 64.0
+	# Range: 0.0 ~ 256.0
+	maxDisplayOffset = 64.0
+	# Default: 100
+	# Range: 0 ~ 200
+	maxVolumePercent = 100
+
+[permissions]
+	#Allowed Values: ANY_PLAYER, OWNER_ONLY, CREATIVE_ONLY, OPERATOR_ONLY
+	editPermission = "OWNER_ONLY"
+
+[sources]
+	allowYouTube = true
+	#Allow images and GIFs hosted on imgur.com (i.imgur.com included), in addition to urlHostAllowlist.
+	allowImgur = true
+	urlHostAllowlist = ["youtube.com", "youtu.be"]

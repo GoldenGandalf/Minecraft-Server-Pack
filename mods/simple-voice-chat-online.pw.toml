@@ -1,0 +1,13 @@
+name = "Simple Voice Chat Online"
+filename = "svco-1.4.0+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c03a71b9bda92922655912e2087c2a1205e28dee"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9082806
+project-id = 1660136

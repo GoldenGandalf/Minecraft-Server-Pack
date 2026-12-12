@@ -1,0 +1,11 @@
+[relationships]
+	#Recall real gifts, shared preferences, reconciliations and reunions in dialogue. Disabling this keeps saved facts.
+	importantMemories = true
+	#Known nearby NPCs may offer a small gift. The player chooses whether to accept.
+	reciprocalGifts = true
+	#Allow one common flower or snack when an NPC has no suitable item. Disable for inventory-only gifts.
+	generatedKeepsakes = true
+	#Chance at each eligible check. Checks occur at most every 2 minutes; offers have persistent player and NPC cooldowns.
+	# Default: 0.2
+	# Range: 0.0 ~ 1.0
+	reciprocalGiftChance = 0.2

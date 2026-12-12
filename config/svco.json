@@ -1,0 +1,17 @@
+{
+  "enabled": true,
+  "detectTimeoutTicks": 100,
+  "voiceDistance": 32.0,
+  "punchTimeoutMs": 4000,
+  "autoReconnect": true,
+  "maxReconnectAttempts": 5,
+  "chatNotifications": true,
+  "toastNotifications": true,
+  "relayIcons": true,
+  "checkUpdates": true,
+  "proxyEnabled": false,
+  "proxyHost": "",
+  "proxyPort": 1080,
+  "proxyUsername": "",
+  "proxyPassword": ""
+}

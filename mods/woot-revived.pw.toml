@@ -1,0 +1,13 @@
+name = "Woot Revived"
+filename = "woot-revived-21.1.1.13-kjs.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e72606fea26fe62f6ad5e9868198300657196ce6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9435429
+project-id = 1337238

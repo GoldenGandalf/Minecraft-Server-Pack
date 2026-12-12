@@ -1,0 +1,13 @@
+name = "Modern Portal Gun"
+filename = "portal_gun-neoforge-1.21.1-1.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c2eecf5f0d523f8b6e7f67786225a42c5192222d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9263207
+project-id = 1741569
