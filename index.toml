@@ -1425,7 +1425,7 @@ metafile = true
 
 [[files]]
 file = "mods/mca-expressions.pw.toml"
-hash = "da32d44291278cb29e56378b1a3fc492f214389ac53c39bc14135c812aa6fa69"
+hash = "11120b380e28bbb9e98e280ed70da3b82192ac815ef371b0d7bfc28840ff0d22"
 metafile = true
 
 [[files]]
