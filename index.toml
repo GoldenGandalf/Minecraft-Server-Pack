@@ -1729,11 +1729,6 @@ hash = "7e3027c119bbd5e6af324be80fb8b7328c091d0b63955e26952e71acc329d8f1"
 metafile = true
 
 [[files]]
-file = "mods/polymorph_plus.pw.toml"
-hash = "5ce74a45c4f776abc823b587d5b9ee5f383ca9c2c83bcd2a5e2069e28eb99fe5"
-metafile = true
-
-[[files]]
 file = "mods/polymorphic-occultism.pw.toml"
 hash = "9e187f5d1be5054c975997b928ac329bda0f6a0cf92bdf0b447fda9cbf214a5f"
 metafile = true
@@ -1861,11 +1856,6 @@ metafile = true
 [[files]]
 file = "mods/smartbrainlib.pw.toml"
 hash = "6e7ce9c2aee5bb72d2698eb89035c9b2458d20daa0782e1a03cfba7a6647621e"
-metafile = true
-
-[[files]]
-file = "mods/snad-redstone-edition.pw.toml"
-hash = "6fa1f092342aa0cd89ae69855c7c1ed47004ce4340ddd68e6039ef5c2ae798a9"
 metafile = true
 
 [[files]]
