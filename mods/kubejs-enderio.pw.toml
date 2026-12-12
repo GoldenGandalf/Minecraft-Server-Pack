@@ -1,0 +1,13 @@
+name = "KubeJS EnderIO"
+filename = "kubejs_enderio-neoforge-1.21.1-0.14.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BotkzaBk/versions/Zy32Aemq/kubejs_enderio-neoforge-1.21.1-0.14.0.jar"
+hash-format = "sha512"
+hash = "42d609bb127a4ebc8c94dfbdd2fd03c1ba4e837174866f6c7b62d50d3d09ef7080f76deabd0f768acd5e72ea96d4b1fe321d987b05efb0e6e9901bf79df2a3ca"
+
+[update]
+[update.modrinth]
+mod-id = "BotkzaBk"
+version = "Zy32Aemq"

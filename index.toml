@@ -945,6 +945,11 @@ file = "mods/NoChatRestrictions-NeoForge-MC1.21.11-v1.1.0.jar"
 hash = "e022a21c975fb4507203a69214a4e0731d59e525edb70b2717709c62d3a5e14a"
 
 [[files]]
+file = "mods/aaron.pw.toml"
+hash = "08fd216271da296687050e35d778572511cff9bb1fd1e0f256acf02a9b9cb259"
+metafile = true
+
+[[files]]
 file = "mods/advanced-peripherals.pw.toml"
 hash = "8ad9e191313985caddeb6716f795ada61cb0a509ba92a5d23c3ce80256bb05a5"
 metafile = true
@@ -1010,6 +1015,16 @@ hash = "9412ae80a3b8633c4b8507402610c4d8ad3e27809a27a9a76263d16fa7347b2e"
 metafile = true
 
 [[files]]
+file = "mods/astral-sorcery.pw.toml"
+hash = "88329d424bbabb5f39558c2cd33b7ccf5c6027de148d433cd4904ce08e88660c"
+metafile = true
+
+[[files]]
+file = "mods/athena-ctm.pw.toml"
+hash = "f54cf71372645810ce22b0ba68e706139565437150e4cfd22bde4c14606099c4"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
 hash = "a08668f08c95c4c28f37aeb856d2201512154d4e0cc32f538962ddcc7c017edc"
 metafile = true
@@ -1032,6 +1047,11 @@ metafile = true
 [[files]]
 file = "mods/botany-pots.pw.toml"
 hash = "f200a085681a40047222b701f6a52fc098b51702a2debd909d1789fac78a9c38"
+metafile = true
+
+[[files]]
+file = "mods/botany-trees.pw.toml"
+hash = "75ee5511e4bb37c0f13486e2a550bea43dcf630f38201b4c61a1ae284cbccf94"
 metafile = true
 
 [[files]]
@@ -1081,6 +1101,11 @@ metafile = true
 [[files]]
 file = "mods/comforts.pw.toml"
 hash = "b66c76dd9148686b0bccc5166839892b2442197504510bd9cca1306755a18ad1"
+metafile = true
+
+[[files]]
+file = "mods/confluence.pw.toml"
+hash = "92a386185d98a3425a02acf3cbc1740f4f38f53a06de3032d684071951970419"
 metafile = true
 
 [[files]]
@@ -1184,6 +1209,11 @@ hash = "b4085a5772cddefe655155a25d0d24d2f8f34017c61d9cd786d7a9868abf9092"
 metafile = true
 
 [[files]]
+file = "mods/enderio.pw.toml"
+hash = "f0482bc4672da66931ed8b0ddcf734461f85066c4fc85d2a787594efd8756d41"
+metafile = true
+
+[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "d1e078300372d05e18f8e3e08b1a6cfa89f6b318a0001b2ac0025964688844c2"
 metafile = true
@@ -1191,6 +1221,11 @@ metafile = true
 [[files]]
 file = "mods/epherolib.pw.toml"
 hash = "bb3972a97a3915f202ce571fc7b943b2055119a0d70404424505e4dbc811958c"
+metafile = true
+
+[[files]]
+file = "mods/excessive-utilities.pw.toml"
+hash = "75b11100166eaaffe6d39990b66229738550d9fe9d2d48f4315c79d97e3fcd9a"
 metafile = true
 
 [[files]]
@@ -1206,6 +1241,11 @@ metafile = true
 [[files]]
 file = "mods/extrastorage.pw.toml"
 hash = "e3242f4bfa90e5d3b102026033fcf48bc05d33a1487776aa5bb74727dc3582b8"
+metafile = true
+
+[[files]]
+file = "mods/extreme-reactors.pw.toml"
+hash = "9f2a55fd8c5d124b09d2baf4442276f554b86a9a9792ecf3e191bf57a42e2975"
 metafile = true
 
 [[files]]
@@ -1246,6 +1286,11 @@ metafile = true
 [[files]]
 file = "mods/flux-networks.pw.toml"
 hash = "ad8209e472d463c9fcd19ca708fcd9c1a4a1bc69c9f0ca22efeacb414e9ab7a8"
+metafile = true
+
+[[files]]
+file = "mods/forbidden-arcanus.pw.toml"
+hash = "1781b20756b9c2b0bd930e18bbe7cd8c66d822018d95d74b5ffbbfac19aa94ff"
 metafile = true
 
 [[files]]
@@ -1324,6 +1369,16 @@ hash = "8c586053dc2be56d21d52aa9c8c7b33bdf17b5e3f65216a6f18be258d06d7944"
 metafile = true
 
 [[files]]
+file = "mods/jade.pw.toml"
+hash = "0a63a47d6ca498aa5b8af8304d397f0a2a9d3d911d48e71a1b949ed9df5e14ab"
+metafile = true
+
+[[files]]
+file = "mods/jamd.pw.toml"
+hash = "d79e4f41f50658be56d750bc32f3be1033c35cd9597bc599c89bc3fda7a54e82"
+metafile = true
+
+[[files]]
 file = "mods/jdte.pw.toml"
 hash = "21f75f54ffc8b39b48d9ef4c0a5d108bbbb62ce8f0166280cda938dfe1f4ecb2"
 metafile = true
@@ -1336,6 +1391,11 @@ metafile = true
 [[files]]
 file = "mods/just-dire-things.pw.toml"
 hash = "fd6d935a0145a7992c3ba365c66f655c65587c9c812db55adab264144e11ce3f"
+metafile = true
+
+[[files]]
+file = "mods/kotlin-for-forge.pw.toml"
+hash = "52be2f8af37fa9a10f817b3a676e56c9cdf33a3632048d8e922312878244b794"
 metafile = true
 
 [[files]]
@@ -1359,13 +1419,28 @@ hash = "e9e69ecae2d5f8c843747cb52d709425d16c02036a088c38c9a8cc71d09e9579"
 metafile = true
 
 [[files]]
+file = "mods/kubejs-enderio.pw.toml"
+hash = "eb4c53a2a91fcb665294847d5da6bd59c133e368544dc38acace328e474300fa"
+metafile = true
+
+[[files]]
 file = "mods/kubejs-mekanism.pw.toml"
 hash = "d8e177615c38e56e8f712f9144c0f9f50e74adf5fe88c7fb0aa88e33cb1dbcdc"
 metafile = true
 
 [[files]]
+file = "mods/kubejs-oritech.pw.toml"
+hash = "ace749d349728358c3c5eb8fc76aec6b2b15aac2ef0d847ebcc2b6d59fd47963"
+metafile = true
+
+[[files]]
 file = "mods/kubejs.pw.toml"
 hash = "031e809b62d4d70a66be3e68ab7deeffba17027bb785c83b95c6dcfd4a4e6a8d"
+metafile = true
+
+[[files]]
+file = "mods/lightmans-currency.pw.toml"
+hash = "97291195318f55fa24d48f5a4a64b52f7ca55efab09cb6fa240b7a9b29259042"
 metafile = true
 
 [[files]]
@@ -1431,6 +1506,11 @@ metafile = true
 [[files]]
 file = "mods/macaws-windows.pw.toml"
 hash = "85b0bb55b80d196b879fe6755cd7cc509f6ecd5706bb25acd43826da5335dd57"
+metafile = true
+
+[[files]]
+file = "mods/mahou-tsukai.pw.toml"
+hash = "35241e0a2e68fb7a253bda3a1d0eaf8e2597bf4aa4e385a53bc901f00fbe985a"
 metafile = true
 
 [[files]]
@@ -1519,6 +1599,11 @@ hash = "fa50fe257fcd338c12dcfbc5bb145922dbad83b33677c4bb2cda9e4678f55008"
 metafile = true
 
 [[files]]
+file = "mods/modonomicon.pw.toml"
+hash = "baffe975cc50a52d106aa2449dc539f000b339419f5527d85b7fc840efaf9cc1"
+metafile = true
+
+[[files]]
 file = "mods/monolib.pw.toml"
 hash = "9a330e2a5586a3aa8b5532b92f81fe40ae86a586a2c5110edf577901a4a359ad"
 metafile = true
@@ -1554,13 +1639,38 @@ hash = "78cf82fda4c8a7ea9556cf4481b43f38762151bcac0a09fd412f82d5f0883cc7"
 metafile = true
 
 [[files]]
+file = "mods/nirvana.pw.toml"
+hash = "600cb587148cd482a82ab297b14e90313483c617587c9cbbd04b435a2c28e858"
+metafile = true
+
+[[files]]
 file = "mods/nyctography.pw.toml"
 hash = "0fa2bd5bdf0edfb930a18849a49fdf049fb100b5c8eaacb4f7f8c24827fa47f4"
 metafile = true
 
 [[files]]
+file = "mods/observerlib.pw.toml"
+hash = "ff407a1e06ce5a70fd10e60a9c822a69d2722d8d1b5751918ff65145a976036e"
+metafile = true
+
+[[files]]
+file = "mods/occultism-kubejs.pw.toml"
+hash = "d9550fc4468a0b7b5365f4d8e45be67e7a9378c6b059485c199b2866e58d93d9"
+metafile = true
+
+[[files]]
+file = "mods/occultism.pw.toml"
+hash = "8c23e63e94bb05069e27518d72d9671782892fe284f19a250b825e7bafb9d37f"
+metafile = true
+
+[[files]]
 file = "mods/openblocks-elevator.pw.toml"
 hash = "bc3e79ec7c82f0e4b752ba7f41709e1e87e25169cf96b7c38dafefeaf876a80f"
+metafile = true
+
+[[files]]
+file = "mods/oritech.pw.toml"
+hash = "d3cd293f0937b39348afb64fd978d9f5f9953ddd41bb65b740478976a09b142d"
 metafile = true
 
 [[files]]
@@ -1614,6 +1724,21 @@ hash = "7e3027c119bbd5e6af324be80fb8b7328c091d0b63955e26952e71acc329d8f1"
 metafile = true
 
 [[files]]
+file = "mods/polymorph_plus.pw.toml"
+hash = "5ce74a45c4f776abc823b587d5b9ee5f383ca9c2c83bcd2a5e2069e28eb99fe5"
+metafile = true
+
+[[files]]
+file = "mods/polymorphic-occultism.pw.toml"
+hash = "9e187f5d1be5054c975997b928ac329bda0f6a0cf92bdf0b447fda9cbf214a5f"
+metafile = true
+
+[[files]]
+file = "mods/powah-rearchitected.pw.toml"
+hash = "a6f8726db6be3d6efc3a3561166db9d30d48dc2feef5e5d7e0ecbff86b3a2f82"
+metafile = true
+
+[[files]]
 file = "mods/prefab.pw.toml"
 hash = "2fa07074ecf63444c4704fad0c2d552dd2d2524331d608df37f5e1748e4f931f"
 metafile = true
@@ -1636,6 +1761,16 @@ metafile = true
 [[files]]
 file = "mods/refined-storage.pw.toml"
 hash = "2c257ee5f2c8a3454e423610b61d113cf736c86b7b1f5079dc8e119346a0d7a0"
+metafile = true
+
+[[files]]
+file = "mods/relics-mod.pw.toml"
+hash = "4e7957a021038ebf5a82186e96a173479bfb91b87a369db382d5957007fb9cfd"
+metafile = true
+
+[[files]]
+file = "mods/reliquary-reincarnations.pw.toml"
+hash = "f3720fcdcd5288faec7b0371f2978bfbfb8198dbf7fc38f673c0723bc3ce46f5"
 metafile = true
 
 [[files]]
@@ -1704,6 +1839,11 @@ hash = "8f6cfad3e81dd742e0e8a633f3d272c414c422be16f03dc8edea8e210b962d68"
 metafile = true
 
 [[files]]
+file = "mods/shoppers-lightmans-currency-addon.pw.toml"
+hash = "1d4e9a083dc47f6eecfe1f276b74f1dfe7ebffaa17b51cd89164683d7d38ce5d"
+metafile = true
+
+[[files]]
 file = "mods/simple-voice-chat-online.pw.toml"
 hash = "590a022f2720b698dd52bf13dae46b7770e1865a009dcbf1344d887f58e16d24"
 metafile = true
@@ -1711,6 +1851,11 @@ metafile = true
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
 hash = "a1f6bfecd4098396ad7df0ec212ebd5b76fe1c14223f9e4a712eb16738fc5b7a"
+metafile = true
+
+[[files]]
+file = "mods/smartbrainlib.pw.toml"
+hash = "6e7ce9c2aee5bb72d2698eb89035c9b2458d20daa0782e1a03cfba7a6647621e"
 metafile = true
 
 [[files]]
@@ -1759,6 +1904,11 @@ hash = "27de993750a4553ecc08b62f88f79ac476f11d934167ce74ca1201a0c87bbf23"
 metafile = true
 
 [[files]]
+file = "mods/the-harrower.pw.toml"
+hash = "2c6f5e35b7b6ae453597b88acdef59c63659e2638580a5e5c7a4063c32d9ee85"
+metafile = true
+
+[[files]]
 file = "mods/the-twilight-forest.pw.toml"
 hash = "9088f93a00bc3242f0239a7115bdcbc4480e19c6120f5396fb3af27d77abda3e"
 metafile = true
@@ -1771,6 +1921,11 @@ metafile = true
 [[files]]
 file = "mods/trash-cans.pw.toml"
 hash = "d7c58f2875722afafadd5770053534f232786b6527bd1c67003a611907e05ee8"
+metafile = true
+
+[[files]]
+file = "mods/trenzalore.pw.toml"
+hash = "97b31515b4ea9f529c8d41770bc4e584321929b014bd5ab460905114de17492b"
 metafile = true
 
 [[files]]
@@ -1801,6 +1956,16 @@ metafile = true
 [[files]]
 file = "mods/xaeros-minimap.pw.toml"
 hash = "70e12b988f0efd4df56597d3f37fe37608584b876ff3e713e4f5d966a37a4a25"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "3a8e91aecdb602039ba1f7445bbf6b64cc5a46344339a3ffaf3b2e3eb2f5bcbc"
+metafile = true
+
+[[files]]
+file = "mods/zerocore.pw.toml"
+hash = "c9013fc843c24ead9783e56a7d11f001f005d5ad30b161ea8d61e7aa46024767"
 metafile = true
 
 [[files]]

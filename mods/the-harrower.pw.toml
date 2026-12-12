@@ -1,0 +1,13 @@
+name = "The Harrower"
+filename = "harrower-neoforge-1.21.1-1.3.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "becb0845df1145deaa0f8778ffa2d27179a086a0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10141572
+project-id = 1775488
