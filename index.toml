@@ -1109,6 +1109,11 @@ hash = "4b0ca63279620ec9ba4c63820a9d4f9ceea9b717227137ea19e5c420c820f858"
 metafile = true
 
 [[files]]
+file = "mods/createaddition.pw.toml"
+hash = "e5052e0fcba9af1e3c6c0734829b441bc5a23012108bf203ca01825ca12ff6b1"
+metafile = true
+
+[[files]]
 file = "mods/creativecore.pw.toml"
 hash = "1284134a268c1d328ad7f0e7e49302c8d45f4bdf93830312a5a9463b19310108"
 metafile = true
@@ -1256,6 +1261,11 @@ metafile = true
 [[files]]
 file = "mods/fusion-connected-textures.pw.toml"
 hash = "95a80f36acd4b9c1f1895a35c3527770a614665b29f3c03ffbf9c22f02d3f459"
+metafile = true
+
+[[files]]
+file = "mods/gambling-items.pw.toml"
+hash = "a4c20db4f95ec7eea25b8e1d97d8d99564e247bff5aa2293a08f1c014fe2e5b5"
 metafile = true
 
 [[files]]
@@ -1429,6 +1439,16 @@ hash = "11120b380e28bbb9e98e280ed70da3b82192ac815ef371b0d7bfc28840ff0d22"
 metafile = true
 
 [[files]]
+file = "mods/mca-female-gender-physics.pw.toml"
+hash = "33a5c16d148a2cec08c179f80604993014c3c365dfb9497908406c08c75d4698"
+metafile = true
+
+[[files]]
+file = "mods/mca-romantic-expansion.pw.toml"
+hash = "e1311df4a9c744fa2950ab0386381848fb333197cdff6d25c53c2178a46a2139"
+metafile = true
+
+[[files]]
 file = "mods/mca-social-expansion.pw.toml"
 hash = "65ffaeb509e51ec146a35fe0427752e14f590784ac6937a730388daa67430130"
 metafile = true
@@ -1475,7 +1495,7 @@ metafile = true
 
 [[files]]
 file = "mods/minecraft-comes-alive-reborn.pw.toml"
-hash = "9df145eb4d59032b754eb0f3441261316ccdf718de56ad89029bf36b6f48a8c8"
+hash = "7c6ef09ca389bff1576630e992e2b988ed405c779267ae795dc5c46773ded37e"
 metafile = true
 
 [[files]]
