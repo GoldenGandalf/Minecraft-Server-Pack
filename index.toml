@@ -1068,11 +1068,6 @@ file = "mods/cc-tweaked-1.21.1-forge-1.119.0.jar"
 hash = "169e2fe0445e320562c0568baa4c796a69a3464a0a5e902c484be1be3e326a0b"
 
 [[files]]
-file = "mods/cc-tweaked-x-lightmans-currency-cclc.pw.toml"
-hash = "bcf5313dfe93e57ae8679f59cb14f4488fc25a62883bfc2e49209de4b9149450"
-metafile = true
-
-[[files]]
 file = "mods/click-machine.pw.toml"
 hash = "ee67fef2a0cb134dbbca260b3f70cd0bc8f15ed9617fdffc134758c756658fb7"
 metafile = true
@@ -1435,11 +1430,6 @@ metafile = true
 [[files]]
 file = "mods/kubejs.pw.toml"
 hash = "031e809b62d4d70a66be3e68ab7deeffba17027bb785c83b95c6dcfd4a4e6a8d"
-metafile = true
-
-[[files]]
-file = "mods/lightmans-currency.pw.toml"
-hash = "97291195318f55fa24d48f5a4a64b52f7ca55efab09cb6fa240b7a9b29259042"
 metafile = true
 
 [[files]]
@@ -1830,11 +1820,6 @@ metafile = true
 [[files]]
 file = "mods/shatterbyte-lib.pw.toml"
 hash = "8f6cfad3e81dd742e0e8a633f3d272c414c422be16f03dc8edea8e210b962d68"
-metafile = true
-
-[[files]]
-file = "mods/shoppers-lightmans-currency-addon.pw.toml"
-hash = "1d4e9a083dc47f6eecfe1f276b74f1dfe7ebffaa17b51cd89164683d7d38ce5d"
 metafile = true
 
 [[files]]
