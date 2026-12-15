@@ -1,0 +1,13 @@
+name = "Kitty Knights"
+filename = "kittyknights-neoforge-1.21.1-1.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b1365b8a8745f1f00ca39a5e915a1228538e2614"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10248151
+project-id = 1852296

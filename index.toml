@@ -999,6 +999,11 @@ hash = "9412ae80a3b8633c4b8507402610c4d8ad3e27809a27a9a76263d16fa7347b2e"
 metafile = true
 
 [[files]]
+file = "mods/artifacts.pw.toml"
+hash = "416b7f130791397fb2ceb9e89ce3fd0e870f207c8e40b759c069cb58b7544314"
+metafile = true
+
+[[files]]
 file = "mods/astral-sorcery.pw.toml"
 hash = "88329d424bbabb5f39558c2cd33b7ccf5c6027de148d433cd4904ce08e88660c"
 metafile = true
@@ -1375,6 +1380,16 @@ metafile = true
 [[files]]
 file = "mods/just-dire-things.pw.toml"
 hash = "fd6d935a0145a7992c3ba365c66f655c65587c9c812db55adab264144e11ce3f"
+metafile = true
+
+[[files]]
+file = "mods/keybind-finder.pw.toml"
+hash = "51c8c151d55e1403222dd6cc71e410dbe06b2d6551e1d2d2ff07eba3b2b34bc2"
+metafile = true
+
+[[files]]
+file = "mods/kitty-knights.pw.toml"
+hash = "cb598328e9d30f748e4d0fe36167051db4bdc684fbd5c01ca72bba85ba457fa5"
 metafile = true
 
 [[files]]

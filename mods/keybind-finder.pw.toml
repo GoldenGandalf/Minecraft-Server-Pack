@@ -1,0 +1,13 @@
+name = "Keybind Finder"
+filename = "keybindfinder-neoforge-1.21.1-1.0.0.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "2f29f74162ff5af760ab639de9583b73857d1e4b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9310253
+project-id = 1763440
