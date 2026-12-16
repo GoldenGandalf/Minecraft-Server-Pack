@@ -1218,11 +1218,6 @@ hash = "e206e53e79c196615bebfc9f5dfa943c11c1361e1c7dc4f8f952c86b95e0f0ca"
 metafile = true
 
 [[files]]
-file = "mods/extra-utilities-reborn.pw.toml"
-hash = "c825abbf4cdad912c76a201e055eb9240ef947fab0193f141a7737df3c6e7dbe"
-metafile = true
-
-[[files]]
 file = "mods/extrastorage.pw.toml"
 hash = "e3242f4bfa90e5d3b102026033fcf48bc05d33a1487776aa5bb74727dc3582b8"
 metafile = true
