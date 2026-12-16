@@ -1293,11 +1293,6 @@ hash = "95a80f36acd4b9c1f1895a35c3527770a614665b29f3c03ffbf9c22f02d3f459"
 metafile = true
 
 [[files]]
-file = "mods/gambling-items.pw.toml"
-hash = "a4c20db4f95ec7eea25b8e1d97d8d99564e247bff5aa2293a08f1c014fe2e5b5"
-metafile = true
-
-[[files]]
 file = "mods/geckolib.pw.toml"
 hash = "196cf656ac9680b747d4059ac3d5124800088a6e2bcbc2c5118b22d41e7d21fd"
 metafile = true
