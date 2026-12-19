@@ -1113,6 +1113,11 @@ hash = "72ea48eeb92f1122ca23268b337af3f95c06f05ad5988e4165b5a86902352ccf"
 metafile = true
 
 [[files]]
+file = "mods/create-wrapped.pw.toml"
+hash = "1b2a4683a4b27783b8d51e5125bd26b1f1b20d7da58d92dc19ee61163d1bcd62"
+metafile = true
+
+[[files]]
 file = "mods/create.pw.toml"
 hash = "4b0ca63279620ec9ba4c63820a9d4f9ceea9b717227137ea19e5c420c820f858"
 metafile = true
